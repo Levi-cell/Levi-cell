@@ -8,7 +8,9 @@ Hello there!!
 
 ## Recent projects and commit history
 
-As of December 10, 2026, my GitHub contribution calendar still shows gaps after I linked the email I used for earlier commits. The four projects below contain 215 of my commits through December 9. Each link opens the dated commit history on the project's default branch.
+In 2025, I lost access to my `levigov21` Gmail inbox and started using `edcaspfilho` as the Gmail address for my GitHub account. I pushed my work as `Levi-cell`, and Git on my computer continued to record `levigov21` as the author email on these commits.
+
+On December 10, 2026, I linked the old address to my GitHub profile. The contribution calendar still showed gaps that day. You can see 215 of my commits through December 9, 2026, in the four project histories below.
 
 | Project | What I built | Commit history |
 | --- | --- | --- |
